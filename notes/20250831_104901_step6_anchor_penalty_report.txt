@@ -1,0 +1,2 @@
+Anchor regression invariance penalty (proxy): 0.002495
+Env map: {'ckd': 0, 'diabetes': 1, 'framingham': 2, 'heartfail': 3}

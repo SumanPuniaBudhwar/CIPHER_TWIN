@@ -1,0 +1,8 @@
+CIPHER-Twin (Analytical Prototype)
+Date: 20250831_112440
+Scope: Chronic disease risk (CVD, T2DM, CKD) + survival (if present)
+Data: Kaggle public datasets (union). No raw PHI used. Environment anchors = dataset sources.
+Methods: Physiology-aware NCDE-ready encoder; federated self-supervised pretraining with DP-style clipping; anchor regression invariance; conformal risk control.
+Intended use: research & methodological demonstration; not clinical.
+Limitations: Weak labels derived from dataset origin where explicit disease labels absent; limited temporal depth in provided CSVs; text/wearable modalities skipped if not available.
+Fairness: Group-wise coverage and AUC gap reporting (sex when provided).

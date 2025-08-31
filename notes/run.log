@@ -1,0 +1,222 @@
+[2025-08-31 10:48:40] Searching for local datasets in working/input/mnt/data …
+[2025-08-31 10:48:40] framingham: shape=(4240, 16) | first 10 cols: ['male', 'age', 'education', 'currentSmoker', 'cigsPerDay', 'BPMeds', 'prevalentStroke', 'prevalentHyp', 'diabetes', 'totChol']
+[2025-08-31 10:48:40] diabetes: shape=(101766, 50) | first 10 cols: ['encounter_id', 'patient_nbr', 'race', 'gender', 'age', 'weight', 'admission_type_id', 'discharge_disposition_id', 'admission_source_id', 'time_in_hospital']
+[2025-08-31 10:48:40] ckd: shape=(400, 26) | first 10 cols: ['id', 'age', 'bp', 'sg', 'al', 'su', 'rbc', 'pc', 'pcc', 'ba']
+[2025-08-31 10:48:40] heartfail: shape=(299, 13) | first 10 cols: ['age', 'anaemia', 'creatinine_phosphokinase', 'diabetes', 'ejection_fraction', 'high_blood_pressure', 'platelets', 'serum_creatinine', 'serum_sodium', 'sex']
+[2025-08-31 10:49:01] LaTeX rendering enabled (lmodern).
+[2025-08-31 10:49:01] Device: cuda | #GPUs: 1 | CPU cores: 28
+[2025-08-31 10:49:01] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_104901_step1_dataset_paths.xlsx
+[2025-08-31 10:49:05] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_104901_step1_dataset_sizes.eps
+[2025-08-31 10:49:06] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_104901_step2_missingness_framingham.xlsx
+[2025-08-31 10:49:06] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_104901_step2_missingness_diabetes.xlsx
+[2025-08-31 10:49:06] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_104901_step2_missingness_ckd.xlsx
+[2025-08-31 10:49:06] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_104901_step2_missingness_heartfail.xlsx
+[2025-08-31 10:49:06] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_104901_step2_ontology_framingham.xlsx
+[2025-08-31 10:49:06] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_104901_step2_ontology_diabetes.xlsx
+[2025-08-31 10:49:06] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_104901_step2_ontology_ckd.xlsx
+[2025-08-31 10:49:06] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_104901_step2_ontology_heartfail.xlsx
+[2025-08-31 10:49:11] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_104901_step2_missingness_heatmap_framingham.eps
+[2025-08-31 10:49:17] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_104901_step2_missingness_heatmap_diabetes.eps
+[2025-08-31 10:49:22] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_104901_step2_missingness_heatmap_ckd.eps
+[2025-08-31 10:49:26] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_104901_step2_missingness_heatmap_heartfail.eps
+[2025-08-31 10:49:27] Saved note → D:\CIPHER_TWIN\exports\notes\20250831_104901_step3_graph_build_framingham.txt
+[2025-08-31 10:49:29] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_104901_step3_biomarker_counts_framingham.eps
+[2025-08-31 10:49:29] Saved note → D:\CIPHER_TWIN\exports\notes\20250831_104901_step3_graph_build_diabetes.txt
+[2025-08-31 10:49:32] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_104901_step3_biomarker_counts_diabetes.eps
+[2025-08-31 10:49:32] Saved note → D:\CIPHER_TWIN\exports\notes\20250831_104901_step3_graph_build_ckd.txt
+[2025-08-31 10:49:34] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_104901_step3_biomarker_counts_ckd.eps
+[2025-08-31 10:49:34] Saved note → D:\CIPHER_TWIN\exports\notes\20250831_104901_step3_graph_build_heartfail.txt
+[2025-08-31 10:49:37] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_104901_step3_biomarker_counts_heartfail.eps
+[2025-08-31 10:49:37] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_104901_step4_phys_penalties_summary.xlsx
+[2025-08-31 10:49:40] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_104901_step4_phys_penalties_bars.eps
+[2025-08-31 10:50:06] [GMM] site=framingham ep=1 mean_loss=0.2660
+[2025-08-31 10:50:19] [GMM] site=framingham ep=2 mean_loss=0.2265
+[2025-08-31 10:50:33] [GMM] site=framingham ep=3 mean_loss=0.2076
+[2025-08-31 10:50:46] [GMM] site=framingham ep=4 mean_loss=0.1707
+[2025-08-31 10:50:58] [GMM] site=framingham ep=5 mean_loss=0.1545
+[2025-08-31 10:56:20] [GMM] site=diabetes ep=1 mean_loss=0.1178
+[2025-08-31 11:01:44] [GMM] site=diabetes ep=2 mean_loss=0.0211
+[2025-08-31 11:06:38] [GMM] site=diabetes ep=3 mean_loss=0.0153
+[2025-08-31 11:11:59] [GMM] site=diabetes ep=4 mean_loss=0.0132
+[2025-08-31 11:17:12] [GMM] site=diabetes ep=5 mean_loss=0.0112
+[2025-08-31 11:17:13] [GMM] site=ckd ep=1 mean_loss=0.6701
+[2025-08-31 11:17:15] [GMM] site=ckd ep=2 mean_loss=0.5839
+[2025-08-31 11:17:16] [GMM] site=ckd ep=3 mean_loss=0.4224
+[2025-08-31 11:17:17] [GMM] site=ckd ep=4 mean_loss=0.6117
+[2025-08-31 11:17:18] [GMM] site=ckd ep=5 mean_loss=0.6513
+[2025-08-31 11:17:19] [GMM] site=heartfail ep=1 mean_loss=0.8663
+[2025-08-31 11:17:20] [GMM] site=heartfail ep=2 mean_loss=0.5859
+[2025-08-31 11:17:20] [GMM] site=heartfail ep=3 mean_loss=0.4486
+[2025-08-31 11:17:21] [GMM] site=heartfail ep=4 mean_loss=0.4882
+[2025-08-31 11:17:22] [GMM] site=heartfail ep=5 mean_loss=0.5597
+[2025-08-31 11:17:22] Federated pretraining complete.
+[2025-08-31 11:17:22] Saved note → D:\CIPHER_TWIN\exports\notes\20250831_104901_step5_federated_pretraining_done.txt
+[2025-08-31 11:17:22] Saved note → D:\CIPHER_TWIN\exports\notes\20250831_104901_step6_anchor_penalty_report.txt
+[2025-08-31 11:17:24] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_104901_step6_proxy_risk_by_env.eps
+[2025-08-31 11:17:24] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_104901_step7_splits.xlsx
+[2025-08-31 11:24:35] Searching for local datasets in working/input/mnt/data …
+[2025-08-31 11:24:35] framingham: shape=(4240, 16) | first 10 cols: ['male', 'age', 'education', 'currentSmoker', 'cigsPerDay', 'BPMeds', 'prevalentStroke', 'prevalentHyp', 'diabetes', 'totChol']
+[2025-08-31 11:24:35] diabetes: shape=(101766, 50) | first 10 cols: ['encounter_id', 'patient_nbr', 'race', 'gender', 'age', 'weight', 'admission_type_id', 'discharge_disposition_id', 'admission_source_id', 'time_in_hospital']
+[2025-08-31 11:24:35] ckd: shape=(400, 26) | first 10 cols: ['id', 'age', 'bp', 'sg', 'al', 'su', 'rbc', 'pc', 'pcc', 'ba']
+[2025-08-31 11:24:35] heartfail: shape=(299, 13) | first 10 cols: ['age', 'anaemia', 'creatinine_phosphokinase', 'diabetes', 'ejection_fraction', 'high_blood_pressure', 'platelets', 'serum_creatinine', 'serum_sodium', 'sex']
+[2025-08-31 11:24:40] LaTeX rendering enabled (lmodern).
+[2025-08-31 11:24:40] Device: cuda | #GPUs: 1 | CPU cores: 28
+[2025-08-31 11:24:40] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_step1_dataset_paths.xlsx
+[2025-08-31 11:24:43] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_step1_dataset_sizes.eps
+[2025-08-31 11:24:43] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_step2_missingness_framingham.xlsx
+[2025-08-31 11:24:44] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_step2_missingness_diabetes.xlsx
+[2025-08-31 11:24:44] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_step2_missingness_ckd.xlsx
+[2025-08-31 11:24:44] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_step2_missingness_heartfail.xlsx
+[2025-08-31 11:24:44] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_step2_ontology_framingham.xlsx
+[2025-08-31 11:24:44] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_step2_ontology_diabetes.xlsx
+[2025-08-31 11:24:44] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_step2_ontology_ckd.xlsx
+[2025-08-31 11:24:44] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_step2_ontology_heartfail.xlsx
+[2025-08-31 11:24:46] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_step2_missingness_heatmap_framingham.eps
+[2025-08-31 11:24:49] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_step2_missingness_heatmap_diabetes.eps
+[2025-08-31 11:24:51] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_step2_missingness_heatmap_ckd.eps
+[2025-08-31 11:24:53] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_step2_missingness_heatmap_heartfail.eps
+[2025-08-31 11:24:53] Saved note → D:\CIPHER_TWIN\exports\notes\20250831_112440_step3_graph_build_framingham.txt
+[2025-08-31 11:24:54] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_step3_biomarker_counts_framingham.eps
+[2025-08-31 11:24:54] Saved note → D:\CIPHER_TWIN\exports\notes\20250831_112440_step3_graph_build_diabetes.txt
+[2025-08-31 11:24:55] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_step3_biomarker_counts_diabetes.eps
+[2025-08-31 11:24:55] Saved note → D:\CIPHER_TWIN\exports\notes\20250831_112440_step3_graph_build_ckd.txt
+[2025-08-31 11:24:57] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_step3_biomarker_counts_ckd.eps
+[2025-08-31 11:24:57] Saved note → D:\CIPHER_TWIN\exports\notes\20250831_112440_step3_graph_build_heartfail.txt
+[2025-08-31 11:24:58] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_step3_biomarker_counts_heartfail.eps
+[2025-08-31 11:24:58] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_step4_phys_penalties_summary.xlsx
+[2025-08-31 11:25:00] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_step4_phys_penalties_bars.eps
+[2025-08-31 11:25:15] [GMM] site=framingham ep=1 mean_loss=0.2760
+[2025-08-31 11:25:28] [GMM] site=framingham ep=2 mean_loss=0.2400
+[2025-08-31 11:25:42] [GMM] site=framingham ep=3 mean_loss=0.2209
+[2025-08-31 11:25:54] [GMM] site=framingham ep=4 mean_loss=0.1905
+[2025-08-31 11:26:07] [GMM] site=framingham ep=5 mean_loss=0.1791
+[2025-08-31 11:31:29] [GMM] site=diabetes ep=1 mean_loss=0.1786
+[2025-08-31 11:36:49] [GMM] site=diabetes ep=2 mean_loss=0.0529
+[2025-08-31 11:42:15] [GMM] site=diabetes ep=3 mean_loss=0.0230
+[2025-08-31 11:47:30] [GMM] site=diabetes ep=4 mean_loss=0.0178
+[2025-08-31 11:52:53] [GMM] site=diabetes ep=5 mean_loss=0.0155
+[2025-08-31 11:52:54] [GMM] site=ckd ep=1 mean_loss=0.6701
+[2025-08-31 11:52:56] [GMM] site=ckd ep=2 mean_loss=0.5839
+[2025-08-31 11:52:57] [GMM] site=ckd ep=3 mean_loss=0.4224
+[2025-08-31 11:52:58] [GMM] site=ckd ep=4 mean_loss=0.6117
+[2025-08-31 11:53:00] [GMM] site=ckd ep=5 mean_loss=0.6513
+[2025-08-31 11:53:01] [GMM] site=heartfail ep=1 mean_loss=0.8663
+[2025-08-31 11:53:02] [GMM] site=heartfail ep=2 mean_loss=0.5859
+[2025-08-31 11:53:03] [GMM] site=heartfail ep=3 mean_loss=0.4486
+[2025-08-31 11:53:04] [GMM] site=heartfail ep=4 mean_loss=0.4882
+[2025-08-31 11:53:04] [GMM] site=heartfail ep=5 mean_loss=0.5597
+[2025-08-31 11:53:04] Federated pretraining complete.
+[2025-08-31 11:53:04] Saved note → D:\CIPHER_TWIN\exports\notes\20250831_112440_step5_federated_pretraining_done.txt
+[2025-08-31 11:53:04] Saved note → D:\CIPHER_TWIN\exports\notes\20250831_112440_step6_anchor_penalty_report.txt
+[2025-08-31 11:53:06] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_step6_proxy_risk_by_env.eps
+[2025-08-31 11:53:06] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_step7_splits.xlsx
+[2025-08-31 12:03:37] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_step7_splits.xlsx
+[2025-08-31 12:05:36] [Supervised heads] ep=1 train_loss=3.7234
+[2025-08-31 12:06:00] [Supervised heads] ep=1 val_bce=0.1137
+[2025-08-31 12:07:54] [Supervised heads] ep=2 train_loss=2.3486
+[2025-08-31 12:08:18] [Supervised heads] ep=2 val_bce=0.1024
+[2025-08-31 12:10:16] [Supervised heads] ep=3 train_loss=2.2708
+[2025-08-31 12:10:38] [Supervised heads] ep=3 val_bce=0.0764
+[2025-08-31 12:12:42] [Supervised heads] ep=4 train_loss=1.9665
+[2025-08-31 12:13:05] [Supervised heads] ep=4 val_bce=0.0247
+[2025-08-31 12:15:08] [Supervised heads] ep=5 train_loss=2.0059
+[2025-08-31 12:15:30] [Supervised heads] ep=5 val_bce=0.0160
+[2025-08-31 12:17:30] [Supervised heads] ep=6 train_loss=2.0503
+[2025-08-31 12:17:54] [Supervised heads] ep=6 val_bce=0.0186
+[2025-08-31 12:20:01] [Supervised heads] ep=7 train_loss=1.9472
+[2025-08-31 12:20:25] [Supervised heads] ep=7 val_bce=0.0134
+[2025-08-31 12:22:27] [Supervised heads] ep=8 train_loss=1.8867
+[2025-08-31 12:22:54] [Supervised heads] ep=8 val_bce=0.0132
+[2025-08-31 12:22:54] Saved note → D:\CIPHER_TWIN\exports\notes\20250831_112440_step7_heads_fitted.txt
+[2025-08-31 12:23:18] Saved note → D:\CIPHER_TWIN\exports\notes\20250831_112440_step8_conformal_thresholds.txt
+[2025-08-31 12:23:39] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_step8_conformal_coverage.xlsx
+[2025-08-31 12:23:41] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_step8_reliability_and_setsize.eps
+[2025-08-31 12:23:41] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_step9_shift_ewma.xlsx
+[2025-08-31 12:23:48] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_step9_ewma_conformal_scores.eps
+[2025-08-31 12:25:16] [Distill] ep=1 loss=40.0787
+[2025-08-31 12:26:46] [Distill] ep=2 loss=4.4254
+[2025-08-31 12:28:12] [Distill] ep=3 loss=0.9298
+[2025-08-31 12:29:40] [Distill] ep=4 loss=0.2690
+[2025-08-31 12:31:09] [Distill] ep=5 loss=0.1957
+[2025-08-31 12:31:09] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_step10_model_sizes.xlsx
+[2025-08-31 12:31:10] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_step10_params_bar.eps
+[2025-08-31 12:31:35] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_step11_evaluation_metrics.xlsx
+[2025-08-31 12:31:36] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_step11_eval_bar.eps
+[2025-08-31 12:33:29] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_step11_fairness_sex_aucgap.xlsx
+[2025-08-31 12:33:29] Saved note → D:\CIPHER_TWIN\exports\notes\20250831_112440_step12_config_dump.txt
+[2025-08-31 12:33:29] Saved note → D:\CIPHER_TWIN\exports\notes\20250831_112440_step12_model_card.txt
+[2025-08-31 12:33:29] Pipeline finished. All tables and EPS figures are in /kaggle/working/exports/
+[2025-08-31 12:33:29] Saved inference artifacts → D:\CIPHER_TWIN\exports\models
+[2025-08-31 12:33:42] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_A_dataset_inventory.xlsx
+[2025-08-31 12:33:42] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_B_top_missing_framingham.xlsx
+[2025-08-31 12:33:42] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_B_top_missing_diabetes.xlsx
+[2025-08-31 12:33:42] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_B_top_missing_ckd.xlsx
+[2025-08-31 12:33:42] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_B_top_missing_heartfail.xlsx
+[2025-08-31 12:33:42] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_C_top_spearman_framingham.xlsx
+[2025-08-31 12:33:42] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_C_top_spearman_diabetes.xlsx
+[2025-08-31 12:33:42] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_C_top_spearman_ckd.xlsx
+[2025-08-31 12:33:42] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_C_top_spearman_heartfail.xlsx
+[2025-08-31 12:33:42] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_D_conformal_thresholds_coverage.xlsx
+[2025-08-31 12:33:47] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_E_discrimination_bootstrap.xlsx
+[2025-08-31 12:33:47] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_F_fairness_sex.xlsx
+[2025-08-31 12:33:47] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_G_model_complexity.xlsx
+[2025-08-31 12:34:50] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_R_P01_umap_embeddings_by_env.eps
+[2025-08-31 12:34:54] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_R_P02_roc_per_label.eps
+[2025-08-31 12:34:59] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_R_P03_pr_per_label.eps
+[2025-08-31 12:35:02] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_R_P04_calibration_CVD.eps
+[2025-08-31 12:35:04] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_R_P04_calibration_T2DM.eps
+[2025-08-31 12:35:06] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_R_P04_calibration_CKD.eps
+[2025-08-31 12:35:06] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_alpha_coverage_size.xlsx
+[2025-08-31 12:42:08] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_A_dataset_inventory.xlsx
+[2025-08-31 12:42:08] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_B_top_missing_framingham.xlsx
+[2025-08-31 12:42:08] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_B_top_missing_diabetes.xlsx
+[2025-08-31 12:42:08] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_B_top_missing_ckd.xlsx
+[2025-08-31 12:42:08] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_B_top_missing_heartfail.xlsx
+[2025-08-31 12:42:08] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_C_top_spearman_framingham.xlsx
+[2025-08-31 12:42:08] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_C_top_spearman_diabetes.xlsx
+[2025-08-31 12:42:08] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_C_top_spearman_ckd.xlsx
+[2025-08-31 12:42:08] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_C_top_spearman_heartfail.xlsx
+[2025-08-31 12:42:08] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_D_conformal_thresholds_coverage.xlsx
+[2025-08-31 12:42:14] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_E_discrimination_bootstrap.xlsx
+[2025-08-31 12:42:14] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_F_fairness_sex.xlsx
+[2025-08-31 12:42:14] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_G_model_complexity.xlsx
+[2025-08-31 12:42:51] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_R_P01_umap_embeddings_by_env.eps
+[2025-08-31 12:42:53] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_R_P02_roc_per_label.eps
+[2025-08-31 12:42:54] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_R_P03_pr_per_label.eps
+[2025-08-31 12:42:55] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_R_P04_calibration_CVD.eps
+[2025-08-31 12:42:57] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_R_P04_calibration_T2DM.eps
+[2025-08-31 12:42:58] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_R_P04_calibration_CKD.eps
+[2025-08-31 12:42:58] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_alpha_coverage_size.xlsx
+[2025-08-31 12:43:00] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_R_P05_conformal_cov_size_vs_alpha.eps
+[2025-08-31 12:43:03] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_R_P06_setsize_hist.eps
+[2025-08-31 12:43:07] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_R_P07_proxy_risk_violin.eps
+[2025-08-31 12:43:27] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_R_P08_union_corr_heatmap.eps
+[2025-08-31 12:59:36] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_A_dataset_inventory.xlsx
+[2025-08-31 12:59:36] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_B_top_missing_framingham.xlsx
+[2025-08-31 12:59:36] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_B_top_missing_diabetes.xlsx
+[2025-08-31 12:59:36] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_B_top_missing_ckd.xlsx
+[2025-08-31 12:59:36] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_B_top_missing_heartfail.xlsx
+[2025-08-31 12:59:36] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_C_top_spearman_framingham.xlsx
+[2025-08-31 12:59:37] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_C_top_spearman_diabetes.xlsx
+[2025-08-31 12:59:37] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_C_top_spearman_ckd.xlsx
+[2025-08-31 12:59:37] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_C_top_spearman_heartfail.xlsx
+[2025-08-31 12:59:37] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_D_conformal_thresholds_coverage.xlsx
+[2025-08-31 12:59:43] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_E_discrimination_bootstrap.xlsx
+[2025-08-31 12:59:43] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_F_fairness_sex.xlsx
+[2025-08-31 12:59:43] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_G_model_complexity.xlsx
+[2025-08-31 13:00:20] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_R_P01_umap_embeddings_by_env.eps
+[2025-08-31 13:00:21] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_R_P02_roc_per_label.eps
+[2025-08-31 13:00:22] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_R_P03_pr_per_label.eps
+[2025-08-31 13:00:24] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_R_P04_calibration_CVD.eps
+[2025-08-31 13:00:25] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_R_P04_calibration_T2DM.eps
+[2025-08-31 13:00:26] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_R_P04_calibration_CKD.eps
+[2025-08-31 13:00:26] Saved table → D:\CIPHER_TWIN\exports\tables\20250831_112440_R_TAB_alpha_coverage_size.xlsx
+[2025-08-31 13:00:28] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_R_P05_conformal_cov_size_vs_alpha.eps
+[2025-08-31 13:00:29] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_R_P06_setsize_hist.eps
+[2025-08-31 13:00:31] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_R_P07_proxy_risk_violin.eps
+[2025-08-31 13:00:33] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_R_P08_union_corr_heatmap.eps
+[2025-08-31 13:01:04] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_R_P09_teacher_student_cosine.eps
+[2025-08-31 13:01:31] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_R_P10_pred_median_survival_bins.eps
+[2025-08-31 13:01:34] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_R_P11_conformal_thresholds_bar.eps
+[2025-08-31 13:01:36] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_R_P12_calibration_CVD_male.eps
+[2025-08-31 13:01:38] Saved figure → D:\CIPHER_TWIN\exports\figures\20250831_112440_R_P12_calibration_CVD_female.eps

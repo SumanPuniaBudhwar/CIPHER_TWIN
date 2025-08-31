@@ -1,0 +1,41 @@
+{
+  "seed": 2025,
+  "date": "20250831_112440",
+  "devices": {
+    "gpu_count": 1,
+    "device": "cuda"
+  },
+  "datasets": [
+    {
+      "dataset": "framingham",
+      "path": "D:\\CIPHER_TWIN\\framingham.csv"
+    },
+    {
+      "dataset": "diabetes",
+      "path": "D:\\CIPHER_TWIN\\diabetic_data.csv"
+    },
+    {
+      "dataset": "ckd",
+      "path": "D:\\CIPHER_TWIN\\kidney_disease.csv"
+    },
+    {
+      "dataset": "heartfail",
+      "path": "D:\\CIPHER_TWIN\\heart_failure_clinical_records_dataset.csv"
+    }
+  ],
+  "methods": {
+    "encoder": "SimpleTwinEncoder (biomarker+sdoh) with federated GMM pretraining (DP clipping+noise)",
+    "ncde": "torchcde-ready (activated when sequential data available)",
+    "physiology_priors": [
+      "Bergman glucose-insulin",
+      "eGFR decline",
+      "BP baroreflex surrogate"
+    ],
+    "causal": "Anchor regression penalty on environment anchors",
+    "risk_head": "MLP + sigmoid (3 labels)",
+    "survival_head": "Discrete-time hazard (20 bins)",
+    "conformal": "Per-label thresholds via quantiles on calibration set (alpha=0.1)",
+    "robustness": "EWMA of conformal scores for drift alerts",
+    "distillation": "TinyEncoder distilled against teacher embeddings (MSE)"
+  }
+}
